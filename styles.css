@@ -1,20 +1,20 @@
 /* ============================================
-   MULÈNE — Design System
+   LA ROMANCE — Design System
    ============================================ */
 :root {
-  /* Palette — drawn from the product (velvet black, wine lining, warm light) */
-  --ink: #141210;
-  --ink-soft: #2A2624;
-  --ink-mute: #5A5552;
-  --paper: #F6F3EF;
-  --paper-warm: #F0EBE5;
-  --paper-deep: #E7E1D9;
-  --line: rgba(20, 18, 16, 0.14);
-  --line-strong: rgba(20, 18, 16, 0.28);
-  --wine: #6B2F3A;
-  --wine-soft: #8A4A55;
-  --sand: #B89A7A;
-  --sand-pale: #D6C7B5;
+  /* Palette — drawn from the boutique identity (black, gold, warm brown) */
+  --ink: #0C0C0C;
+  --ink-soft: #362E1C;
+  --ink-mute: #5A5245;
+  --paper: #F7F4EE;
+  --paper-warm: #F1ECE2;
+  --paper-deep: #E7DFD0;
+  --line: rgba(12, 12, 12, 0.14);
+  --line-strong: rgba(12, 12, 12, 0.28);
+  --wine: #8A6B2E;
+  --wine-soft: #A48947;
+  --sand: #C2A254;
+  --sand-pale: #DDC993;
 
   --serif: 'Marcellus', 'Times New Roman', serif;
   --sans: 'Onest', system-ui, -apple-system, sans-serif;
@@ -248,10 +248,11 @@ a:focus-visible {
 
 .brand-name {
   font-family: var(--serif);
-  font-size: 20px;
-  letter-spacing: 0.28em;
+  font-size: 18px;
+  letter-spacing: 0.18em;
   font-weight: 400;
-  padding-left: 0.28em;
+  padding-left: 0.18em;
+  white-space: nowrap;
 }
 
 .site-nav {
@@ -425,11 +426,11 @@ a:focus-visible {
 .hero-title {
   font-family: var(--serif);
   font-weight: 400;
-  font-size: clamp(3.4rem, 9.5vw, 8.8rem);
-  line-height: 0.92;
-  letter-spacing: -0.035em;
+  font-size: clamp(2.6rem, 6.4vw, 6.2rem);
+  line-height: 1.02;
+  letter-spacing: -0.03em;
   margin: 10px 0 10px;
-  max-width: 980px;
+  max-width: 1080px;
 }
 
 .hero-title-line {
@@ -438,8 +439,7 @@ a:focus-visible {
 
 .hero-title-line--italic {
   font-style: italic;
-  color: #E6DDD1;
-  margin-left: 0.42em;
+  color: var(--sand-pale);
 }
 
 .hero-bottom {
@@ -459,6 +459,14 @@ a:focus-visible {
   color: #E6E0D8;
   max-width: 520px;
   font-weight: 300;
+  margin-bottom: 12px;
+}
+
+.hero-facts {
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  color: var(--sand-pale);
 }
 
 .hero-actions {
@@ -1492,6 +1500,48 @@ a:focus-visible {
   max-width: 440px;
   padding-top: 4px;
 }
+
+.promesse-maison {
+  font-size: 16px;
+  line-height: 1.85;
+  color: #5A5245;
+  max-width: 440px;
+  margin-bottom: 36px;
+}
+
+.inline-link {
+  color: #8A6B2E;
+  font-weight: 500;
+  border-bottom: 1px solid rgba(194, 162, 84, 0.6);
+  transition: color 0.3s ease, border-color 0.3s ease;
+}
+
+.inline-link:hover {
+  color: var(--ink);
+  border-color: var(--ink);
+}
+
+.promesse-identite {
+  max-width: 440px;
+}
+
+.promesse-identite-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  background: #0C0C0C;
+  border: 1px solid rgba(194, 162, 84, 0.25);
+}
+
+.promesse-identite-caption {
+  display: block;
+  margin-top: 12px;
+  font-size: 11px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-mute);
+}
+
 /* ============================================
    ACQUÉRIR
    ============================================ */
@@ -1597,6 +1647,18 @@ a:focus-visible {
   line-height: 1.7;
   color: #A9A29A;
   max-width: 340px;
+}
+
+.acquerir-offer-row--price .acquerir-offer-label {
+  color: #D6C493;
+}
+
+.acquerir-price {
+  font-family: var(--serif);
+  font-size: 30px;
+  line-height: 1.1;
+  letter-spacing: 0.01em;
+  color: var(--sand);
 }
 
 /* ============================================
@@ -1841,6 +1903,7 @@ a:focus-visible {
   }
   .details-card--large .details-card-media {
     aspect-ratio: 4 / 4;
+    height: auto;
   }
   .promesse-inner {
     grid-template-columns: 1fr;
@@ -1958,7 +2021,7 @@ a:focus-visible {
 
 @media (max-width: 640px) {
   .hero-title {
-    font-size: clamp(3rem, 14.5vw, 5.2rem);
+    font-size: clamp(2.2rem, 10.5vw, 3.6rem);
   }
   .hero-title-line--italic {
     margin-left: 0.18em;

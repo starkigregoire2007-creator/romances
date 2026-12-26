@@ -3,106 +3,100 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Mule de luxe — une silhouette sculptée, pensée comme un objet. Découvrir la pièce.">
-  <title>MULÈNE — Mule de luxe</title>
+  <meta name="description" content="La Romance — Mules à talons ornées de strass. Brillez de mille feux à chacun de vos pas. Tailles 38 à 42, 7 000 FCFA. Commandez sur WhatsApp au +228 97 80 33 37.">
+  <title>LA ROMANCE — Mules à strass</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Onest:wght@300;400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <!-- Grain / cursor glow canvas -->
   <canvas id="grain-canvas" class="grain-canvas" aria-hidden="true"></canvas>
   <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
 
-  <!-- Navigation -->
   <header class="site-header" id="siteHeader">
-    <a class="brand" href="#top" aria-label="MULÈNE accueil">
+    <a class="brand" href="#top" aria-label="La Romance accueil">
       <span class="brand-mark" aria-hidden="true"></span>
-      <span class="brand-name">MULÈNE</span>
+      <span class="brand-name">LA ROMANCE</span>
     </a>
     <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="siteNav" aria-label="Ouvrir le menu">
       <span></span><span></span>
     </button>
     <nav class="site-nav" id="siteNav" aria-label="Navigation principale">
       <a class="nav-link" href="#piece">La pièce</a>
-      <a class="nav-link" href="#matiere">Matière</a>
+      <a class="nav-link" href="#occasions">Occasions</a>
       <a class="nav-link" href="#galerie">Galerie</a>
-      <a class="nav-link nav-link--pill" href="#acquerir">Acquérir</a>
+      <a class="nav-link nav-link--pill" href="#acquerir">Commander</a>
     </nav>
   </header>
 
   <main id="top">
-    <!-- HERO -->
+    <!-- HERO : animation produit -->
     <section class="hero" aria-label="Introduction">
       <div class="hero-media">
-        <video class="hero-video" id="heroVideo" autoplay muted loop playsinline preload="metadata" poster="image_produit_18ea35a4.jpg">
-          <source src="Camera_moves_around_luxury_mules-clip-1_31038716.mp4" type="video/mp4">
+        <video class="hero-video" id="heroVideo" autoplay muted loop playsinline preload="auto" poster="image_produit_18ea35a4.jpg">
+          <source src="Animation_for_website_product_897e37e1_1080p.mp4" type="video/mp4">
         </video>
         <div class="hero-scrim" aria-hidden="true"></div>
       </div>
 
       <div class="hero-inner">
-        <p class="eyebrow hero-eyebrow" data-reveal>
-          <span class="eyebrow-line" aria-hidden="true"></span>
-          <span>Objet n° 01 — Collection signature</span>
-        </p>
-
         <h1 class="hero-title" data-reveal>
-          <span class="hero-title-line">La mule,</span>
-          <span class="hero-title-line hero-title-line--italic">sculptée.</span>
+          <span class="hero-title-line">Brillez de <em class="hero-title-line--italic">mille feux</em></span>
+          <span class="hero-title-line">à chacun de vos pas.</span>
         </h1>
 
         <div class="hero-bottom" data-reveal>
           <p class="hero-lead">
-            Une silhouette nette. Un confort qui se fait oublier.
-            Pensée pour celles et ceux qui marchent avec intention.
+            Sublimez vos tenues avec nos nouvelles mules à talons ornées de strass.
+            Le parfait mélange entre élégance, confort et féminité.
           </p>
+          <p class="hero-facts">7 000 FCFA · Tailles 38 à 42 · 2 coloris</p>
           <div class="hero-actions">
-            <a class="btn-primary" href="#piece" id="heroCta">
-              <span class="btn-primary-text">Découvrir la pièce</span>
+            <a class="btn-primary" href="https://wa.me/22897803337?text=Bonjour%20La%20Romance%2C%20je%20souhaite%20commander%20les%20mules%20%C3%A0%20strass" id="heroCta" target="_blank" rel="noopener noreferrer">
+              <span class="btn-primary-text">Commander sur WhatsApp</span>
               <span class="btn-primary-arrow" aria-hidden="true">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M5 12h14m-6-5 5 5-5 5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
               </span>
             </a>
             <div class="hero-scroll">
               <span class="hero-scroll-line" aria-hidden="true"></span>
-              <span>Défiler</span>
+              <span>Découvrir</span>
             </div>
           </div>
         </div>
       </div>
 
       <div class="hero-aside" aria-hidden="true">
-        <span class="hero-aside-text">MULÈNE / 2026</span>
+        <span class="hero-aside-text">LA ROMANCE / ACCESSOIRES DE MODE</span>
       </div>
     </section>
-    <!-- MANIFESTO / INTRO -->
-    <section class="manifesto section" id="manifeste" aria-label="Manifeste">
+
+    <!-- MANIFESTE -->
+    <section class="manifesto section" aria-label="La promesse">
       <div class="manifesto-inner">
         <div class="manifesto-label" data-reveal>
-          <span class="label-index">La philosophie</span>
+          <span class="label-index">La pièce</span>
         </div>
         <div class="manifesto-content">
           <p class="manifesto-lead" data-reveal>
-            <span class="manifesto-lead-line">Le luxe n'a pas besoin d'élever la voix.</span>
-            <span class="manifesto-lead-line manifesto-lead-line--muted">Il se reconnaît à la justesse d'une ligne,</span>
-            <span class="manifesto-lead-line manifesto-lead-line--muted">au calme d'une matière, à la façon dont un objet</span>
-            <span class="manifesto-lead-line manifesto-lead-line--muted">trouve naturellement sa place.</span>
+            <span class="manifesto-lead-line">Des mules à talons ornées de strass,</span>
+            <span class="manifesto-lead-line manifesto-lead-line--muted">pensées pour illuminer chaque pas.</span>
+            <span class="manifesto-lead-line manifesto-lead-line--muted">Élégance, confort et féminité — réunies</span>
+            <span class="manifesto-lead-line manifesto-lead-line--muted">dans une seule silhouette.</span>
           </p>
           <div class="manifesto-signature" data-reveal>
             <div class="signature-mark" aria-hidden="true">
               <svg viewBox="0 0 120 48" width="120" height="48" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M2 38C18 34 28 14 42 12C56 10 52 36 64 34C76 32 84 10 96 12C104 13 110 24 118 20" stroke="#B89A7A" stroke-width="1.2" stroke-linecap="round"/>
-                <path d="M78 40C88 40 102 38 116 38" stroke="#B89A7A" stroke-width="0.8" stroke-linecap="round" opacity=".6"/>
+                <path d="M2 38C18 34 28 14 42 12C56 10 52 36 64 34C76 32 84 10 96 12C104 13 110 24 118 20" stroke="#C2A254" stroke-width="1.2" stroke-linecap="round"/>
+                <path d="M78 40C88 40 102 38 116 38" stroke="#C2A254" stroke-width="0.8" stroke-linecap="round" opacity=".6"/>
               </svg>
             </div>
-            <p class="signature-name">Mulène, atelier</p>
+            <p class="signature-name">La Romance</p>
           </div>
         </div>
       </div>
     </section>
-
     <!-- LA PIÈCE (PRODUCT FOCUS / 3D TILT) -->
     <section class="piece section section--dark" id="piece" aria-label="La pièce">
       <div class="piece-inner">
@@ -113,10 +107,10 @@
             <div class="piece-stage-ring piece-stage-ring--inner" aria-hidden="true"></div>
             <figure class="piece-figure" id="pieceFigure">
               <div class="piece-figure-card" id="pieceTilt">
-                <img 
-                  src="image_produit_18ea35a4.jpg" 
-                  alt="Mule de luxe en velours noir mat, vue de trois quarts, semelle intérieure bordeaux." 
-                  class="piece-img" 
+                <img
+                  src="image_produit_18ea35a4.jpg"
+                  alt="Mule à talons ornée de strass de La Romance, vue de trois quarts."
+                  class="piece-img"
                   id="pieceImg"
                   width="2720" height="1530"
                   loading="eager"
@@ -127,16 +121,16 @@
               </div>
               <figcaption class="piece-caption">
                 <span class="piece-caption-dot" aria-hidden="true"></span>
-                <span>La mule signature — velours noir</span>
+                <span>La mule à strass — La Romance</span>
               </figcaption>
             </figure>
             <div class="piece-float piece-float--tl" aria-hidden="true">
-              <span class="piece-float-label">Silhouette</span>
-              <span class="piece-float-value">Carrée, assumée</span>
+              <span class="piece-float-label">Détail</span>
+              <span class="piece-float-value">Strass scintillants</span>
             </div>
             <div class="piece-float piece-float--br" aria-hidden="true">
-              <span class="piece-float-label">Portée</span>
-              <span class="piece-float-value">Du matin au soir</span>
+              <span class="piece-float-label">Silhouette</span>
+              <span class="piece-float-value">Bout pointu</span>
             </div>
           </div>
           <p class="piece-hint" data-reveal>
@@ -151,30 +145,34 @@
             <span class="section-label-text">La pièce</span>
           </p>
           <h2 class="section-title">
-            Une présence<br><span class="title-italic">sans effort.</span>
+            Une allure qui<br><span class="title-italic">attire les regards.</span>
           </h2>
           <p class="piece-desc">
-            Dessinée comme un objet d'architecture : une empeigne enveloppante,
-            un carré franc, une semelle intérieure couleur lie-de-vin qui signe
-            la pièce en silence. Chaque angle a été pensé pour tenir la lumière.
+            Sublimez vos tenues avec nos nouvelles mules à talons ornées de strass.
+            Un talon idéal, un bout pointu ultra-tendance et deux coloris sublimes
+            disponibles : de quoi faire tourner toutes les têtes.
           </p>
 
           <div class="piece-specs">
             <div class="spec">
-              <span class="spec-name">Tige</span>
-              <span class="spec-val">Velours noir profond</span>
+              <span class="spec-name">Ornement</span>
+              <span class="spec-val">Strass scintillants</span>
             </div>
             <div class="spec">
-              <span class="spec-name">Doublure</span>
-              <span class="spec-val">Tonalité bordeaux</span>
+              <span class="spec-name">Bout</span>
+              <span class="spec-val">Pointu, ultra-tendance</span>
             </div>
             <div class="spec">
-              <span class="spec-name">Ligne</span>
-              <span class="spec-val">Bout carré, profil bas</span>
+              <span class="spec-name">Talon</span>
+              <span class="spec-val">Talon idéal</span>
             </div>
             <div class="spec">
-              <span class="spec-name">Ressenti</span>
-              <span class="spec-val">Souple, posé, silencieux</span>
+              <span class="spec-name">Tailles</span>
+              <span class="spec-val">38 à 42</span>
+            </div>
+            <div class="spec">
+              <span class="spec-name">Coloris</span>
+              <span class="spec-val">2 coloris disponibles</span>
             </div>
           </div>
 
@@ -185,68 +183,65 @@
         </div>
       </div>
     </section>
-    <!-- MATIÈRE -->
-    <section class="matiere section" id="matiere" aria-label="La matière">
+
+    <!-- OCCASIONS -->
+    <section class="matiere section" id="occasions" aria-label="Les occasions">
       <div class="matiere-inner">
         <div class="matiere-header">
           <div class="matiere-header-left" data-reveal>
             <p class="section-label">
               <span class="section-label-line" aria-hidden="true"></span>
-              <span class="section-label-text">La matière</span>
+              <span class="section-label-text">Les occasions</span>
             </p>
             <h2 class="section-title section-title--dark">
-              Ce que la main<br><span class="title-italic">comprend d'abord.</span>
+              Chaque pas<br><span class="title-italic">devient une entrée.</span>
             </h2>
           </div>
           <p class="matiere-intro" data-reveal>
-            Avant la couleur, avant la forme, il y a le toucher.
-            La mule est conçue comme un objet sensoriel : douce au regard,
-            stable au pas, précise dans ses finitions.
+            Que ce soit pour un mariage, une soirée chic, un dîner ou pour rehausser
+            un look décontracté, ces chaussures feront tourner toutes les têtes.
           </p>
         </div>
 
         <div class="matiere-grid">
           <article class="matiere-card" data-reveal>
             <div class="matiere-card-top">
-              <span class="matiere-card-num">01</span>
               <div class="matiere-card-icon" aria-hidden="true">
-                <svg viewBox="0 0 32 32" width="32" height="32" fill="none"><path d="M6 22c4-2 6-8 10-10s8 2 10 0" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/><path d="M6 16c4-2 6-8 10-10s8 2 10 0" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" opacity=".45"/></svg>
+                <svg viewBox="0 0 32 32" width="32" height="32" fill="none"><path d="M16 4l2.6 7.4L26 14l-7.4 2.6L16 24l-2.6-7.4L6 14l7.4-2.6L16 4z" stroke="currentColor" stroke-width="1.1" stroke-linejoin="round"/></svg>
               </div>
             </div>
-            <h3 class="matiere-card-title">Le velours</h3>
-            <p class="matiere-card-text">Une surface mate, profonde, qui absorbe la lumière au lieu de la renvoyer. Le noir gagne en densité.</p>
+            <h3 class="matiere-card-title">Mariage</h3>
+            <p class="matiere-card-text">Une touche d'éclat pour les grands jours, du premier pas jusqu'à la dernière danse.</p>
           </article>
 
           <article class="matiere-card" data-reveal>
             <div class="matiere-card-top">
-              <span class="matiere-card-num">02</span>
               <div class="matiere-card-icon" aria-hidden="true">
-                <svg viewBox="0 0 32 32" width="32" height="32" fill="none"><path d="M8 8h16v16H8z" stroke="currentColor" stroke-width="1.1"/><path d="M8 20h16" stroke="currentColor" stroke-width="1.1" opacity=".45"/><path d="M12 20v4M20 20v4" stroke="currentColor" stroke-width="1.1" opacity=".45"/></svg>
+                <svg viewBox="0 0 32 32" width="32" height="32" fill="none"><path d="M8 24h16M10 24l2-12 4 6 4-6 2 12" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/><circle cx="16" cy="6" r="1.5" stroke="currentColor" stroke-width="1.1"/></svg>
               </div>
             </div>
-            <h3 class="matiere-card-title">La ligne</h3>
-            <p class="matiere-card-text">Un bout carré qui ancre la silhouette. Une géométrie franche, lisible, qui donne du caractère sans excès.</p>
+            <h3 class="matiere-card-title">Soirée chic &amp; dîner</h3>
+            <p class="matiere-card-text">Le strass capte la lumière et sublime une tenue de soirée sans en faire trop.</p>
           </article>
 
           <article class="matiere-card" data-reveal>
             <div class="matiere-card-top">
-              <span class="matiere-card-num">03</span>
               <div class="matiere-card-icon" aria-hidden="true">
-                <svg viewBox="0 0 32 32" width="32" height="32" fill="none"><circle cx="16" cy="16" r="9" stroke="currentColor" stroke-width="1.1"/><circle cx="16" cy="16" r="3" stroke="currentColor" stroke-width="1.1" opacity=".45"/></svg>
+                <svg viewBox="0 0 32 32" width="32" height="32" fill="none"><path d="M7 22c4-8 10-12 18-12" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/><path d="M9 26h14" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" opacity=".5"/></svg>
               </div>
             </div>
-            <h3 class="matiere-card-title">La signature</h3>
-            <p class="matiere-card-text">Une doublure lie-de-vin, invisible de loin, évidente pour celle ou celui qui la porte. Le détail privé.</p>
+            <h3 class="matiere-card-title">Look décontracté</h3>
+            <p class="matiere-card-text">Une simple paire qui relève un jean ou une robe légère, du matin au soir.</p>
           </article>
         </div>
 
         <div class="matiere-visual" data-reveal>
           <div class="matiere-visual-media">
-            <img src="image_produit_de_ce_produit_62d097cd.jpg" alt="Vue rapprochée de la mule en velours noir, profil gauche sur fond sombre." class="matiere-visual-img" loading="lazy" width="2720" height="1530">
+            <img src="image_produit_de_ce_produit_62d097cd.jpg" alt="Mule à talons ornée de strass, vue de profil." class="matiere-visual-img" loading="lazy" width="2720" height="1530">
           </div>
           <div class="matiere-visual-note">
-            <p class="matiere-visual-quote">« La beauté d'un objet tient à ce qu'il n'a rien à prouver. »</p>
-            <span class="matiere-visual-caption">Profil — la tenue de ligne</span>
+            <p class="matiere-visual-quote">« Brillez de mille feux à chacun de vos pas. »</p>
+            <span class="matiere-visual-caption">Le profil — le talon, la ligne</span>
           </div>
         </div>
       </div>
@@ -260,7 +255,7 @@
               <span class="section-label-line" aria-hidden="true"></span>
               <span class="section-label-text">Galerie</span>
             </p>
-            <h2 class="section-title">Sous chaque angle,<br><span class="title-italic">la même évidence.</span></h2>
+            <h2 class="section-title">Sous chaque angle,<br><span class="title-italic">le même éclat.</span></h2>
           </div>
           <div class="galerie-controls" data-reveal>
             <div class="galerie-index">
@@ -282,10 +277,10 @@
         <div class="galerie-stage" data-reveal>
           <div class="galerie-main">
             <div class="galerie-main-frame" id="galerieFrame">
-              <img src="image_produit_18ea35a4.jpg" alt="Mule en velours noir, vue de trois quarts face." class="galerie-main-img is-active" data-index="0" width="2720" height="1530">
-              <img src="image_produit_de_ce_produit_62d097cd.jpg" alt="Mule en velours noir, vue de profil gauche." class="galerie-main-img" data-index="1" loading="lazy" width="2720" height="1530">
-              <img src="image_produit_de_ce_produit_dc6f6a05.jpg" alt="Mule en velours noir, vue de trois quarts arrière." class="galerie-main-img" data-index="2" loading="lazy" width="2720" height="1530">
-              <img src="image_produit_ea5a2e22.jpg" alt="Mule en velours noir, vue de dessus." class="galerie-main-img" data-index="3" loading="lazy" width="2720" height="1530">
+              <img src="image_produit_18ea35a4.jpg" alt="Mule à strass, vue de trois quarts face." class="galerie-main-img is-active" data-index="0" width="2720" height="1530">
+              <img src="image_produit_de_ce_produit_62d097cd.jpg" alt="Mule à strass, vue de profil gauche." class="galerie-main-img" data-index="1" loading="lazy" width="2720" height="1530">
+              <img src="image_produit_de_ce_produit_dc6f6a05.jpg" alt="Mule à strass, vue de trois quarts arrière." class="galerie-main-img" data-index="2" loading="lazy" width="2720" height="1530">
+              <img src="image_produit_ea5a2e22.jpg" alt="Mule à strass, vue de dessus." class="galerie-main-img" data-index="3" loading="lazy" width="2720" height="1530">
             </div>
             <div class="galerie-meta">
               <span class="galerie-meta-name" id="galerieName">Trois quarts</span>
@@ -314,12 +309,13 @@
         </div>
       </div>
     </section>
-    <!-- EXPERIENCE / RITUEL -->
+
+    <!-- EXPÉRIENCE : vidéo caméra autour du produit -->
     <section class="experience section" aria-label="L'expérience">
       <div class="experience-inner">
         <div class="experience-media" data-reveal>
           <div class="experience-media-frame">
-            <video class="experience-video" id="experienceVideo" muted loop playsinline preload="metadata" poster="image_produit_de_ce_produit_dc6f6a05.jpg">
+            <video class="experience-video" id="experienceVideo" muted loop playsinline preload="none" poster="image_produit_de_ce_produit_dc6f6a05.jpg">
               <source src="Camera_moves_around_luxury_mules-clip-1_31038716.mp4" type="video/mp4">
             </video>
             <button class="video-toggle" id="videoToggle" aria-pressed="false" aria-label="Mettre la vidéo en pause">
@@ -332,7 +328,7 @@
               <span class="video-toggle-label" id="videoToggleLabel">Pause</span>
             </button>
           </div>
-          <p class="experience-media-caption">Étude de lumière — mouvement réel</p>
+          <p class="experience-media-caption">Étude de mouvement — la mule en rotation</p>
         </div>
 
         <div class="experience-content" data-reveal>
@@ -340,31 +336,29 @@
             <span class="section-label-line" aria-hidden="true"></span>
             <span class="section-label-text">L'expérience</span>
           </p>
-          <h2 class="section-title section-title--dark">Porter le calme.</h2>
+          <h2 class="section-title section-title--dark">L'élégance<br><span class="title-italic">en mouvement.</span></h2>
           <p class="experience-lead">
-            Une mule n'est pas qu'une chaussure. C'est un geste : celui d'entrer,
-            de se poser, de se sentir juste. La signature MULÈNE accompagne ce moment
-            sans le surjouer.
+            Le parfait mélange entre élégance, confort et féminité. Une pièce qui
+            accompagne le pas et fait tourner toutes les têtes, sans jamais forcer le trait.
           </p>
 
           <ul class="experience-points">
             <li class="experience-point">
               <span class="experience-point-marker" aria-hidden="true"></span>
-              <span class="experience-point-text"><strong>Stable.</strong> Une assise basse qui ancre le pas.</span>
+              <span class="experience-point-text"><strong>Élégance.</strong> Un bout pointu et des strass qui captent la lumière.</span>
             </li>
             <li class="experience-point">
               <span class="experience-point-marker" aria-hidden="true"></span>
-              <span class="experience-point-text"><strong>Souple.</strong> Le velours cède puis revient, sans contrainte.</span>
+              <span class="experience-point-text"><strong>Confort.</strong> Un talon idéal pour rester à l'aise toute la soirée.</span>
             </li>
             <li class="experience-point">
               <span class="experience-point-marker" aria-hidden="true"></span>
-              <span class="experience-point-text"><strong>Silencieuse.</strong> Une présence qui se remarque, jamais qui ne s'impose.</span>
+              <span class="experience-point-text"><strong>Féminité.</strong> Une silhouette affirmée, du mariage au dîner.</span>
             </li>
           </ul>
         </div>
       </div>
     </section>
-
     <!-- DÉTAILS / MACRO -->
     <section class="details section section--soft" aria-label="Détails">
       <div class="details-inner">
@@ -373,141 +367,154 @@
             <span class="section-label-line" aria-hidden="true"></span>
             <span class="section-label-text">Les détails</span>
           </p>
-          <h2 class="section-title section-title--dark">La différence<br><span class="title-italic">se voit de près.</span></h2>
+          <h2 class="section-title section-title--dark">L'éclat<br><span class="title-italic">se voit de près.</span></h2>
         </div>
         <div class="details-grid">
           <figure class="details-card details-card--large" data-reveal>
             <div class="details-card-media">
-              <img src="image_produit_de_ce_produit_dc6f6a05.jpg" alt="Vue arrière de la mule montrant la courbe du talon et la doublure bordeaux." class="details-card-img" loading="lazy" width="2720" height="1530">
+              <img src="image_produit_de_ce_produit_dc6f6a05.jpg" alt="Vue arrière de la mule à strass et de son talon." class="details-card-img" loading="lazy" width="2720" height="1530">
             </div>
             <figcaption class="details-card-caption">
               <span class="details-card-caption-index">01</span>
-              <span class="details-card-caption-text">La courbe du talon, pensée pour accompagner le pas.</span>
+              <span class="details-card-caption-text">Le talon idéal, une ligne qui met en valeur chaque pas.</span>
             </figcaption>
           </figure>
           <figure class="details-card" data-reveal>
             <div class="details-card-media">
-              <img src="image_produit_ea5a2e22.jpg" alt="Vue de dessus montrant la doublure bordeaux et la forme carrée." class="details-card-img" loading="lazy" width="2720" height="1530">
+              <img src="image_produit_ea5a2e22.jpg" alt="Vue de dessus de la mule à strass, bout pointu." class="details-card-img" loading="lazy" width="2720" height="1530">
             </div>
             <figcaption class="details-card-caption">
               <span class="details-card-caption-index">02</span>
-              <span class="details-card-caption-text">L'intérieur bordeaux, la signature cachée.</span>
+              <span class="details-card-caption-text">Le bout pointu ultra-tendance et les strass disposés avec soin.</span>
             </figcaption>
           </figure>
           <figure class="details-card" data-reveal>
             <div class="details-card-media">
-              <img src="image_produit_de_ce_produit_62d097cd.jpg" alt="Vue de profil montrant la ligne basse et le bout carré." class="details-card-img" loading="lazy" width="2720" height="1530">
+              <img src="image_produit_de_ce_produit_62d097cd.jpg" alt="Vue de profil de la mule à talons ornée de strass." class="details-card-img" loading="lazy" width="2720" height="1530">
             </div>
             <figcaption class="details-card-caption">
               <span class="details-card-caption-index">03</span>
-              <span class="details-card-caption-text">Le profil bas, une ligne qui allonge.</span>
+              <span class="details-card-caption-text">Deux coloris sublimes disponibles, tailles 38 à 42.</span>
             </figcaption>
           </figure>
         </div>
       </div>
     </section>
-    <!-- PROMESSE / VALEURS -->
-    <section class="promesse section" aria-label="La promesse">
+
+    <!-- LA MAISON / IDENTITÉ -->
+    <section class="promesse section" aria-label="La maison">
       <div class="promesse-inner">
         <div class="promesse-left" data-reveal>
           <p class="section-label">
             <span class="section-label-line" aria-hidden="true"></span>
-            <span class="section-label-text">La promesse</span>
+            <span class="section-label-text">La maison</span>
           </p>
-          <h2 class="section-title section-title--dark">Un objet fait<br><span class="title-italic">pour durer.</span></h2>
+          <h2 class="section-title section-title--dark">LA ROMANCE.</h2>
+          <p class="promesse-maison">
+            Parfumerie · Accessoires de mode · Linges de maison.<br>
+            Une maison qui aime les belles matières et les détails qui se remarquent.
+          </p>
+          <div class="promesse-identite">
+            <img src="identite_boutique.jpg" alt="Identité graphique de la boutique La Romance : Parfumerie, Accessoires de mode, Linges de maison, +228 97 80 33 37." class="promesse-identite-img" loading="lazy" width="2720" height="1530">
+            <span class="promesse-identite-caption">Identité de la boutique</span>
+          </div>
         </div>
         <div class="promesse-right">
           <div class="promesse-item" data-reveal>
-            <p class="promesse-item-title">Sélection exigeante</p>
-            <p class="promesse-item-text">Chaque paire est choisie pour la tenue de sa matière et la netteté de sa forme. Rien de superflu.</p>
+            <p class="promesse-item-title">Tailles</p>
+            <p class="promesse-item-text">Disponibles du 38 au 42. Indiquez votre pointure lors de votre commande sur WhatsApp.</p>
           </div>
           <div class="promesse-item" data-reveal>
-            <p class="promesse-item-title">Confort honnête</p>
-            <p class="promesse-item-text">Un porté souple, une assise stable. Le genre de chaussure qu'on oublie aux pieds — et qu'on remarque au miroir.</p>
+            <p class="promesse-item-title">2 coloris</p>
+            <p class="promesse-item-text">Deux coloris sublimes disponibles pour s'accorder à toutes vos tenues.</p>
           </div>
           <div class="promesse-item" data-reveal>
-            <p class="promesse-item-title">Élégance durable</p>
-            <p class="promesse-item-text">Un design qui ne suit pas la saison. Une silhouette qu'on retrouve avec plaisir, année après année.</p>
+            <p class="promesse-item-title">Commande directe</p>
+            <p class="promesse-item-text">Écrivez-nous au <a class="inline-link" href="https://wa.me/22897803337?text=Bonjour%20La%20Romance%2C%20je%20souhaite%20commander%20les%20mules%20%C3%A0%20strass" target="_blank" rel="noopener noreferrer">+228 97 80 33 37</a> pour commander dès aujourd'hui.</p>
           </div>
         </div>
       </div>
     </section>
 
     <!-- ACQUÉRIR / CTA -->
-    <section class="acquerir section section--dark" id="acquerir" aria-label="Acquérir">
+    <section class="acquerir section section--dark" id="acquerir" aria-label="Commander">
       <div class="acquerir-inner">
         <div class="acquerir-visual" data-reveal>
           <div class="acquerir-visual-frame">
-            <img src="image_produit_18ea35a4.jpg" alt="La mule signature MULÈNE en velours noir." class="acquerir-visual-img" loading="lazy" width="2720" height="1530">
+            <img src="image_produit_18ea35a4.jpg" alt="La mule à talons ornée de strass de La Romance." class="acquerir-visual-img" loading="lazy" width="2720" height="1530">
           </div>
         </div>
         <div class="acquerir-content" data-reveal>
           <p class="section-label">
             <span class="section-label-line" aria-hidden="true"></span>
-            <span class="section-label-text">Acquérir</span>
+            <span class="section-label-text">Commander</span>
           </p>
-          <h2 class="section-title">Faites-la vôtre.</h2>
+          <h2 class="section-title">Faites-les vôtres.</h2>
           <p class="acquerir-lead">
-            La mule signature MULÈNE. Une pièce rare, pensée pour celles et ceux
-            qui préfèrent la justesse au bruit.
+            Brillez de mille feux à chacun de vos pas. Écrivez-nous sur WhatsApp
+            pour commander dès aujourd'hui.
           </p>
 
           <div class="acquerir-offer">
             <div class="acquerir-offer-row">
               <span class="acquerir-offer-label">La pièce</span>
-              <span class="acquerir-offer-value">Mule signature — velours noir</span>
+              <span class="acquerir-offer-value">Mules à talons ornées de strass</span>
             </div>
             <div class="acquerir-offer-row">
-              <span class="acquerir-offer-label">Disponibilité</span>
-              <span class="acquerir-offer-value"><span class="dot-live" aria-hidden="true"></span>Sur demande</span>
+              <span class="acquerir-offer-label">Tailles</span>
+              <span class="acquerir-offer-value">38 à 42 · 2 coloris</span>
+            </div>
+            <div class="acquerir-offer-row acquerir-offer-row--price">
+              <span class="acquerir-offer-label">Prix</span>
+              <span class="acquerir-offer-value acquerir-price">7 000 FCFA</span>
             </div>
           </div>
 
           <div class="acquerir-actions">
-            <a class="btn-primary btn-primary--light" href="https://wa.me/0000000000" id="acquireCta" target="_blank" rel="noopener noreferrer">
-              <span class="btn-primary-text">Demander la disponibilité</span>
+            <a class="btn-primary btn-primary--light" href="https://wa.me/22897803337?text=Bonjour%20La%20Romance%2C%20je%20souhaite%20commander%20les%20mules%20%C3%A0%20strass" id="acquireCta" target="_blank" rel="noopener noreferrer">
+              <span class="btn-primary-text">Commander sur WhatsApp</span>
               <span class="btn-primary-arrow" aria-hidden="true">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M5 12h14m-6-5 5 5-5 5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
               </span>
             </a>
-            <p class="acquerir-note">Réponse personnalisée. Échange direct, sans intermédiaire.</p>
+            <p class="acquerir-note">WhatsApp : +228 97 80 33 37. Réponse directe pour confirmer taille et coloris.</p>
           </div>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- FOOTER -->
   <footer class="site-footer" aria-label="Pied de page">
     <div class="footer-inner">
       <div class="footer-brand">
-        <span class="footer-brand-name">MULÈNE</span>
-        <p class="footer-brand-tag">Objets de marche, faits avec intention.</p>
+        <span class="footer-brand-name">LA ROMANCE</span>
+        <p class="footer-brand-tag">Parfumerie · Accessoires de mode · Linges de maison.</p>
       </div>
       <div class="footer-cols">
         <div class="footer-col">
           <p class="footer-col-title">La maison</p>
           <ul class="footer-list">
             <li><a class="footer-link" href="#piece">La pièce</a></li>
-            <li><a class="footer-link" href="#matiere">Matière</a></li>
+            <li><a class="footer-link" href="#occasions">Occasions</a></li>
             <li><a class="footer-link" href="#galerie">Galerie</a></li>
           </ul>
         </div>
         <div class="footer-col">
-          <p class="footer-col-title">Contact</p>
+          <p class="footer-col-title">Commande</p>
           <ul class="footer-list">
-            <li><a class="footer-link" href="https://wa.me/0000000000" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
-            <li><a class="footer-link" href="mailto:bonjour@mulene.com">bonjour@mulene.com</a></li>
+            <li><a class="footer-link" href="https://wa.me/22897803337?text=Bonjour%20La%20Romance%2C%20je%20souhaite%20commander%20les%20mules%20%C3%A0%20strass" target="_blank" rel="noopener noreferrer">WhatsApp +228 97 80 33 37</a></li>
+            <li><a class="footer-link" href="#acquerir">Prix &amp; détails</a></li>
           </ul>
         </div>
         <div class="footer-col">
+          <p class
           <p class="footer-col-title">Note</p>
-          <p class="footer-note">Les visuels présentent la pièce réelle. Chaque écran peut légèrement nuancer les tons.</p>
+          <p class="footer-note">Tailles 38 à 42, 2 coloris disponibles. Les tons peuvent légèrement varier d'un écran à l'autre.</p>
         </div>
       </div>
     </div>
     <div class="footer-bottom">
-      <p class="footer-copy">&copy; 2026 MULÈNE. Tous droits réservés.</p>
+      <p class="footer-copy">&copy; 2026 LA ROMANCE. Tous droits réservés.</p>
       <button class="back-to-top" id="backToTop" aria-label="Revenir en haut">
         <span>Retour en haut</span>
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 19V5m-6 6 6-6 6 6" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
